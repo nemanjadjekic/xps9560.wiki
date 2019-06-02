@@ -55,10 +55,11 @@ After mentioned options are selected, click "Erase and install" button. Installa
 Congratulations! You've installed both operating systems, but it's not done yet.
 
 _**Linux post installation steps related to systemd-boot menu:**_
+
 After powering up PC, press V button or F3-F7 to start systemd menu. Unlike GRUB which shows up a menu for some time (e.g. 20-30 seconds) after BIOS start, systemd boot loader doesn't do this by default. If end user doesn't press any of mentioned keys, it will boot a preferred OS. If you want a systemd menu to be shown after power up, there is a simple solution: 
 * Boot to Pop!_OS
 * Navigate to file _boot/efi/loader.conf_ and add line **timeout #** (**#** = time in seconds). I've set 20 seconds here.
-Source: [Reddit](https://www.reddit.com/r/pop_os/comments/blyqe8/does_pop_os_still_use_systemdboot/)
+Source: [Reddit](https://www.reddit.com/r/pop_os/comments/b3rbaj/noob_at_installing_linux_grub_menu_not_showing_on/)
 
 _**BIOS post installation steps**_
 
@@ -66,3 +67,21 @@ _**BIOS post installation steps**_
 * _General -> Boot Sequence -> Select UEFI -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
 
 _**Additional Linux post installation suggestions:**_
+* [Known issue: Windows and Linux show different date and time](https://www.howtogeek.com/323390/how-to-fix-windows-and-linux-showing-different-times-when-dual-booting/)
+* [Battery life improvements](https://support.system76.com/articles/battery/)
+* [Customisation suggestions](https://www.reddit.com/r/unixporn/)
+
+# References 
+1. [Pop!_OS Official Documentation](https://pop.system76.com/docs/)
+2. [System76 support](https://support.system76.com/articles/)
+3. [Red Hat Enterprise Documentation](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/installation_guide/sect-disk-partitioning-setup-x86#sect-recommended-partitioning-scheme-x86)
+4. [Windowscentral: How to disable Fast startup](https://www.windowscentral.com/how-disable-windows-10-fast-startup)
+5. [CTRL Blog: How to change the UEFI System Partition size in Windows Setup](https://www.ctrl.blog/entry/how-to-esp-windows-setup.html)
+6. [System76's Pop!_OS Switching From GRUB To Systemd-Boot](https://www.phoronix.com/scan.php?page=news_item&px=Pop-OS-systemd-boot)
+7. [r/pop_os: Does Pop!_OS still use systemd-boot?](https://www.reddit.com/r/pop_os/comments/blyqe8/does_pop_os_still_use_systemdboot/)
+8. [r/pop_os: Dual boot](https://www.reddit.com/r/pop_os/comments/8l203q/dual_boot/)
+9. [Pop!_OS and Windows 10, same HDD, dual boot without GRUB, UEFI only](https://www.b247.eu.org/2019/01/popos-and-windows-10-same-hdd-dual-boot.html)
+10. [It's Foss: How To Install Ubuntu Alongside Windows 10](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/)
+11. [r/pop_os: Grub menu not showing on boot](https://www.reddit.com/r/pop_os/comments/b3rbaj/noob_at_installing_linux_grub_menu_not_showing_on/)
+12. [Trafegon: Dell XPS * Clean Dual Boot | Ubuntu and Win 10](https://www.youtube.com/watch?v=p2-Et_3MOYE)
+13. [Zolce source: How To Dual Boot Pop!_OS With Windows](https://www.youtube.com/watch?v=JrTWPmAJBCk)
