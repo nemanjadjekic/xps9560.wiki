@@ -11,3 +11,15 @@ I suggest you to back up your data, if you're doing a fresh install.
 
 # Part I(_BIOS_)
 
+Power up your laptop and press F2 while booting to enter BIOS configuration. Follow next steps to complete BIOS journey:
+* _System configuration -> Sata Operation -> Select AHCI -> Don't select: "Check as Custom User Settings" -> Click OK_
+* _Secure Boot -> Secure Boot Enable -> Select Disabled -> Click Yes -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
+* _General -> Advanced Boot Options -> Select Enable Legacy Option Rom's -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
+* _General -> Boot Sequence -> Select Legacy -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
+
+After these steps save settings and exit BIOS.
+
+
+
+# Part II(_Windows Installation_):
+
