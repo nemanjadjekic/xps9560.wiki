@@ -1,1 +1,12 @@
-Welcome to the xps9560 wiki!
+Welcome to the XPS 9560 tips and tricks wiki!
+
+
+
+**My Dell XPS 9560 specs:**
+* **CPU:** i7 - 7700HQ
+* **RAM:** 32GB DDR4-2400MHz (2x16GB HyperX)
+* **SSD:** 1TB Samsung EVO 970-Plus
+* **GPU:** GeForce 1050 GTX
+* **Display:** FHD (1920x1080)
+* **Batery:** 56Wh Battery
+* **Wi-Fi Card:** Killer 1535
