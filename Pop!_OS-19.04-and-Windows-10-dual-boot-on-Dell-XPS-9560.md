@@ -22,4 +22,9 @@ After these steps save settings and exit BIOS.
 
 
 # Part II(_Windows Installation_):
+I assume that you already have a USB with a fresh Windows 10 installation. If you don't have one refer to this [post](https://www.windowscentral.com/how-create-windows-10-usb-bootable-media-uefi-support).
 
+Windows 10 EFI partition is smaller than 500MB (Windows usually alocate 200-300MB). In order to put Pop!_OS and Windows 10 on same EFI partition it's necessary to expand EFI partition. Probably you're wondering why should you put Pop!_OS and Windows 10 on same EFI partition. Why don't you use two separate partitions? 
+
+_**Short answer:**_
+Pop!_OS uses [systemd bootloader](https://www.phoronix.com/scan.php?page=news_item&px=Pop-OS-systemd-boot target="blank").
