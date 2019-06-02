@@ -85,3 +85,4 @@ _**Additional Linux post installation suggestions:**_
 11. [r/pop_os: Grub menu not showing on boot](https://www.reddit.com/r/pop_os/comments/b3rbaj/noob_at_installing_linux_grub_menu_not_showing_on/)
 12. [Trafegon: Dell XPS * Clean Dual Boot | Ubuntu and Win 10](https://www.youtube.com/watch?v=p2-Et_3MOYE)
 13. [Zolce source: How To Dual Boot Pop!_OS With Windows](https://www.youtube.com/watch?v=JrTWPmAJBCk)
+14. [Arch wiki: Systemd-boot](https://wiki.archlinux.org/index.php/Systemd-boot)
