@@ -9,7 +9,7 @@ This article describes how to install Pop!_OS 19.04 and Windows 10 on fresh SSD.
 
 I suggest you to back up your data, if you're doing a fresh install.
 
-# Part I(_BIOS_)
+# Part I (_BIOS_)
 
 Power up your laptop and press F2 while booting to enter BIOS configuration. Follow next steps to complete BIOS journey:
 * _System configuration -> Sata Operation -> Select AHCI -> Don't select: "Check as Custom User Settings" -> Click OK_
@@ -21,7 +21,7 @@ After these steps save settings and exit BIOS.
 
 
 
-# Part II(_Windows Installation_):
+# Part II (_Windows Installation_):
 I assume that you already have a USB with a fresh Windows 10 installation. If you don't have one refer to this [post](https://www.windowscentral.com/how-create-windows-10-usb-bootable-media-uefi-support).
 
 Windows 10 EFI partition is smaller than 500MB (Windows usually alocate 200-300MB). In order to put Pop!_OS and Windows 10 on same EFI partition it's necessary to expand EFI partition. Probably you're wondering why should you put Pop!_OS and Windows 10 on same EFI partition. Why don't you use two separate partitions? 
@@ -42,7 +42,7 @@ Boot Linux from USB in UEFI mode. If you don't have Linux USB ready, here is a r
 
 When you enter Pop!_OS installation process just follow given steps, until you come to _**Customize Partitions**_ option. Press _**Customize Partitions**_ button. It will open GParted tool which is used to format disks on Linux OS. Now it's time to split rest of the storage. 
 
-Since EFI partition is created with Windows 10, there's no need to create one again. But it's necessary to create SWAP and Linux root partition. Golden rule is to make SWAP = 2 * RAM memory. Since I have 32GB of RAM, I used half of it for swap, because I don't use Hibernation mode. I referenced to [Linux Red Hat site](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/installation_guide/sect-disk-partitioning-setup-x86#sect-recommended-partitioning-scheme-x86) for SWAP memory size. Here's also a [reference table from itsfoss.com](https://itsfoss.com/swap-size/) based on RAM memory and your need for hibernation. After SWAP partition has been created, create Root partition. I used 100GB also for Linux root partition. Select EXT4 format for Linux partition. Rest of memory (around 700GB), I decided to split in two chunks: 500GB and 200GB. In this step format rest of chunks as FAT32.
+Since EFI partition is created with Windows 10, there's no need to create one again. But it's necessary to create SWAP and Linux root partition. Golden rule is to make SWAP = 2 * RAM memory. Since I have 32GB of RAM, I used half of it for swap, because I don't use Hibernation mode. I referenced to [Linux Red Hat site](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/installation_guide/sect-disk-partitioning-setup-x86#sect-recommended-partitioning-scheme-x86) for SWAP memory size. Here's also a [reference table from itsfoss.com](https://itsfoss.com/swap-size/) based on RAM memory and your need for hibernation. After SWAP partition has been created, create Root partition. I used 100GB also for Linux root partition. Select EXT4 format for Linux partition. Rest of memory (around 700GB), I decided to split in two chunks: 500GB and 200GB and format them as FAT32 for now.
 
 After formatting has been done, switch to Linux installation and select following options:
 * EFI partition -> Use partition, but don't check Format option and select Use as: Boot(/boot/efi)
@@ -56,7 +56,7 @@ Congratulations! You've installed both operating systems, but it's not done yet.
 
 _**Linux post installation steps related to systemd-boot menu:**_
 
-After powering up PC, press V button or F3-F7 to start systemd menu. Unlike GRUB which shows up a menu for some time (e.g. 20-30 seconds) after BIOS start, systemd boot loader doesn't do this by default. If end user doesn't press any of mentioned keys, it will boot a preferred OS. If you want a systemd menu to be shown after power up, there is a simple solution: 
+After powering up PC, press V button or F3-F7 to start systemd menu. Unlike GRUB which shows up a menu for some time (e.g. 20-30 seconds) after BIOS start, systemd boot loader doesn't do this by default. If end user doesn't press any of mentioned keys, it will boot a preferred OS. If you want a systemd menu to be shown after power up, without pressing any button, there is a simple solution: 
 * Boot to Pop!_OS
 * Navigate to file _boot/efi/loader.conf_ and add line **timeout #** (**#** = time in seconds). I've set 20 seconds here.
 Source: [Reddit](https://www.reddit.com/r/pop_os/comments/b3rbaj/noob_at_installing_linux_grub_menu_not_showing_on/)
@@ -65,6 +65,9 @@ _**BIOS post installation steps**_
 
 * _General -> Advanced Boot Options -> Deselect Enable Legacy Option Rom's -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
 * _General -> Boot Sequence -> Select UEFI -> Click Apply -> Don't select: "Check as Custom User Settings" -> Click OK_
+
+_**Storage formatting**_
+* I formatted 500GB chunk to be NTFS and 300GB chunk to be formatted as EXT4. I don't like mixing up Windows and Linux files and I don't have need to have common files. But you can format as you like.
 
 _**Additional Linux post installation suggestions:**_
 * [Known issue: Windows and Linux show different date and time](https://www.howtogeek.com/323390/how-to-fix-windows-and-linux-showing-different-times-when-dual-booting/)
