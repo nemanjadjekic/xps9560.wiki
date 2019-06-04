@@ -10,3 +10,5 @@ Welcome to the XPS 9560 tips and tricks wiki!
 * **Display:** FHD (1920x1080)
 * **Batery:** 56Wh Battery
 * **Wi-Fi Card:** Killer 1535
+
+[Dual Boot Guide](https://github.com/nemanjadjekic/xps9560/wiki/Pop!_OS-19.04-and-Windows-10-dual-boot-on-Dell-XPS-9560)
