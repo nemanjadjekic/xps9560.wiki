@@ -3,7 +3,7 @@ Welcome to the XPS 9560 tips and tricks wiki!
 
 
 **My Dell XPS 9560 specs:**
-* **CPU:** i7 - 7700HQ
+* **CPU:** i7 - 7700HQ (2.8GHz; Turbo 3.8GHz; 6MB)
 * **RAM:** 32GB DDR4-2400MHz (2x16GB HyperX)
 * **SSD:** 1TB Samsung EVO 970-Plus
 * **GPU:** GeForce 1050 GTX
