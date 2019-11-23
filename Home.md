@@ -9,6 +9,6 @@ Welcome to the XPS 9560 tips and tricks wiki!
 * **GPU:** GeForce 1050 GTX
 * **Display:** FHD (1920x1080)
 * **Batery:** 56Wh Battery
-* **Wi-Fi Card:** Killer 1535
+* **Wi-Fi Card:** ~~Killer 1535~~ Intel(R) Wireless-AC 9260 160MHz
 
 [Dual Boot Guide](https://github.com/nemanjadjekic/xps9560/wiki/Pop!_OS-19.04-and-Windows-10-dual-boot-on-Dell-XPS-9560)
