@@ -11,4 +11,4 @@ Welcome to the XPS 9560 tips and tricks wiki!
 * **Batery:** 56Wh Battery
 * **Wi-Fi Card:** ~~Killer 1535~~ Intel(R) Wireless-AC 9260 160MHz
 
-[Dual Boot Guide](https://github.com/nemanjadjekic/xps9560/wiki/Pop!_OS-19.04-and-Windows-10-dual-boot-on-Dell-XPS-9560)
+[Dual Boot Guide: Pop!_OS & Windows 10](https://github.com/nemanjadjekic/xps9560/wiki/Pop!_OS-19.04-and-Windows-10-dual-boot-on-Dell-XPS-9560)
