@@ -24,14 +24,15 @@ After these steps save settings and exit BIOS.
 # Part II (_Windows Installation_):
 I assume that you already have a USB with a fresh Windows 10 installation. If you don't have one refer to this [post](https://www.windowscentral.com/how-create-windows-10-usb-bootable-media-uefi-support).
 
-Windows 10 EFI partition is smaller than 500MB (Windows usually alocate 200-300MB). In order to put Pop!_OS and Windows 10 on same EFI partition it's necessary to expand EFI partition. Probably you're wondering why should you put Pop!_OS and Windows 10 on same EFI partition. Why don't you use two separate partitions? 
+Windows 10 EFI partition is smaller than 500MB (Windows usually alocate 200-300MB). In order to put Pop!_OS and Windows 10 on same EFI partition it's necessary to expand EFI partition. You're probably wondering why should you put Pop!_OS and Windows 10 on same EFI partition. Why don't you use two separate partitions? 
 
-_**Short answer:**_
-Pop!_OS uses [systemd boot loader](https://www.phoronix.com/scan.php?page=news_item&px=Pop-OS-systemd-boot").
+* _**Short answer:**_
+Pop!_OS uses [systemd boot loader](https://www.phoronix.com/scan.php?page=news_item&px=Pop-OS-systemd-boot"). 
 
-_**Long answer:**_
-Like I already mentioned Pop!_OS uses systemd boot loader. Unlike GNU GRUB boot loader systemd can't see Windows 10, if Windows 10 is in different EFI partition. This means every time you turn your PC it will load preferred OS. (For e.g. preferred OS in BIOS is Windows 10 and every time you turn on your PC it will load Windows 10. If  you want to switch to Pop!_OS for example, you must enter BIOS and select Pop!_OS.) There is no systemd menu loaded to select preferred OS.
-So in order to increase EFI partition size and to make partition for Windows 10 as well follow this post from [ctrl.blog](https://www.ctrl.blog/entry/how-to-esp-windows-setup.html). Mentioned post explains step by step how to increase EFI partition size. 
+* _**Long answer:**_
+Like I already mentioned Pop!_OS uses systemd boot loader. Unlike GNU GRUB boot loader systemd can't see Windows 10, if Windows 10 is in different EFI partition. This means every time you turn your PC it will load preferred OS. (For e.g. Preferred OS in BIOS is Windows 10 and every time you turn on your PC it will load Windows 10. If  you want to switch to Pop!_OS, you must enter BIOS and select Pop!_OS.) There is no systemd menu loaded to select preferred OS.
+
+In order to increase EFI partition size and to make partition for Windows 10 as well follow this post from [ctrl.blog](https://www.ctrl.blog/entry/how-to-esp-windows-setup.html). Mentioned post explains how to increase EFI partition size step by step. 
 
 After you set preferred EFI size (I used 1GB in my case), select Windows partition (I used 100GB in my case, for Windows installation) and install Windows 10, but don't format rest of partitions. Leave it as it is.
 
