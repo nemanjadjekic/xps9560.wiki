@@ -58,7 +58,7 @@ _**Linux post installation steps related to systemd-boot menu:**_
 
 After powering up PC (in first 5 seconds), press ESC key to start systemd menu (boot selector). Unlike GRUB which shows up a menu (boot selector) for some time (e.g. 20-30 seconds) after BIOS start, systemd boot loader doesn't do this by default. If end user doesn't press ESC key, it will boot a preferred OS. If you want a systemd menu (boot selector) to be shown after power up, without pressing any button, there is a simple solution: 
 * Boot to Pop!_OS
-* Navigate to file _boot/efi/loader.conf_ and add line **timeout #** (**#** = time in seconds). I've set 20 seconds here.
+* Navigate to file _boot/efi/loader/loader.conf_ and add line **timeout #** (**#** = time in seconds). I've set 20 seconds here.
 Source: [Reddit](https://www.reddit.com/r/pop_os/comments/b3rbaj/noob_at_installing_linux_grub_menu_not_showing_on/)
 
 _**BIOS post installation steps**_
