@@ -41,7 +41,7 @@ When you install Windows, I suggest you first to install all necessary drivers a
 # Part III (_Linux installation_)
 Boot Linux from USB in UEFI mode. If you don't have Linux USB ready, here is a reference how to make one on [system76 site](https://support.system76.com/articles/live-disk/). 
 
-When you enter Pop!_OS installation process just follow given steps, until you come to _**Customize Partitions**_ option. Press _**Customize Partitions**_ button. It will open GParted tool which is used to format disks on Linux OS. Now it's time to split rest of the storage. 
+When you enter Pop!_OS installation process just follow given steps, until you come to _**Customize Partitions**_ option. Press _**Customize Partitions**_ button. It will open GParted tool which is used to format disks on Linux OS. Now it's time to split rest of the storage. If you never made a partition with GParted tool, or not sure how to do it, I suggest you to follow _Second Method_ from this [_FOSS Linux_ article.](https://www.fosslinux.com/1064/how-to-create-or-add-a-swap-partition-in-ubuntu-and-linux-mint.htm) It briefly explains how to do it.
 
 Since EFI partition is created with Windows 10, there's no need to create one again. But it's necessary to create SWAP and Linux root partition. Golden rule is to make SWAP = 2 * RAM memory. Since I have 32GB of RAM, I used half of it for swap, because I don't use Hibernation mode. I referenced to [Linux Red Hat site](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/installation_guide/sect-disk-partitioning-setup-x86#sect-recommended-partitioning-scheme-x86) for SWAP memory size. Here's also a [reference table from itsfoss.com](https://itsfoss.com/swap-size/) based on RAM memory and your need for hibernation. After SWAP partition has been created, create Root partition. I used 100GB also for Linux root partition. Select EXT4 format for Linux partition. Rest of memory (around 700GB), I decided to split in two chunks: 500GB and 200GB and format them as FAT32 for now.
 
@@ -90,3 +90,5 @@ _**Additional Linux post installation suggestions:**_
 12. [Trafegon: Dell XPS * Clean Dual Boot | Ubuntu and Win 10](https://www.youtube.com/watch?v=p2-Et_3MOYE)
 13. [Zolce source: How To Dual Boot Pop!_OS With Windows](https://www.youtube.com/watch?v=JrTWPmAJBCk)
 14. [Arch wiki: Systemd-boot](https://wiki.archlinux.org/index.php/Systemd-boot)
+15. [FOSS Linux: Create SWAP in Ubuntu](https://www.fosslinux.com/1064/how-to-create-or-add-a-swap-partition-in-ubuntu-and-linux-mint.htm)
+
